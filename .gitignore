@@ -1,0 +1,11 @@
+# Quartus build & output artifacts
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Quartus workspace (GUI window state)
+*.qws
+
+# Backup files
+*.bak
